@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #c5c7d0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.card {
+    background-color:rgb(244, 243, 247);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    margin: 20px; 
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease-in-out, transform 0.2s;
+    margin-bottom: 20px; 
+}
+
+.btn:hover {
+    background-color: #e68900;
+    transform: scale(1.05);
+}
+
+.link {
+    color: #ff9800;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+.link:hover {
+    text-decoration: underline;
+    color: #e68900;
+}
+
+.text-section {
+    margin-top: 15px;
+}
+
+.text-section p {
+    margin-bottom: 10px; 
+}
+
+@media (max-width: 500px) {
+    .card {
+        padding: 20px;
+        max-width: 90%;
+    }
+
+    .input-field, .btn {
+        padding: 12px;
+        font-size: 16px;  
+    }
+}
